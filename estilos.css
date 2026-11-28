@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap');
+:root{--lila:#a77bd1;--morado:#542477;--rosa:#f6dff0;--crema:#fffaff;--dorado:#c69b53}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(135deg,#f7eafa,#fffaff 48%,#eadcf8);color:#4c315f;font-family:Montserrat,Arial,sans-serif}
+.hidden{display:none}
+.intro{min-height:100vh;display:grid;place-items:center;padding:22px;background:radial-gradient(circle at top,#fff 0,#f1dcff 55%,#d6b8ed 100%)}
+.intro-card{width:min(430px,100%);text-align:center;animation:appear 1.2s ease both}
+.intro-card img{width:100%;max-height:78vh;object-fit:contain;border-radius:22px;box-shadow:0 18px 55px #60337b35}
+button,.map-button{border:0;border-radius:999px;background:linear-gradient(120deg,#8d55c0,#542477);color:white;padding:14px 30px;font-weight:700;font-size:1rem;text-decoration:none;box-shadow:0 8px 22px #54247740;cursor:pointer}
+.intro-card button{margin-top:16px;animation:pulse 2s infinite}
+main{max-width:900px;margin:auto;padding:22px 16px 40px;animation:appear 1s ease}
+.hero,.details,.gallery,footer{background:#ffffffd9;border:1px solid #e8d4ef;border-radius:26px;padding:34px 22px;margin:20px auto;text-align:center;box-shadow:0 12px 35px #60337b12}
+.eyebrow{letter-spacing:3px;font-size:.7rem;color:#9b72b8}
+h1,h2{color:var(--morado)}
+h1{font-family:'Great Vibes',cursive;font-size:clamp(3.3rem,10vw,5.7rem);font-weight:400;margin:8px 0}
+h2{font-family:'Great Vibes',cursive;font-size:2.8rem;font-weight:400;margin:10px}
+.flourish{color:var(--dorado);margin:16px;font-size:1.2rem}
+.intro-text,.small-note,.gallery p,footer p{line-height:1.8;color:#755d83}
+.portrait{width:min(330px,90%);height:420px;object-fit:cover;border:8px solid white;border-radius:180px 180px 28px 28px;box-shadow:0 10px 28px #54247725;margin:18px auto}
+.hero h2{font-size:3rem}
+.details{background:linear-gradient(145deg,#fff,#f8eafa)}
+.date{font-family:'Great Vibes',cursive;font-size:5rem;color:var(--morado);line-height:1}
+.date span{display:block;font:600 .85rem Montserrat;letter-spacing:4px;color:#9b72b8}
+.detail-line{margin:18px 0;font-size:1rem}
+.map-button{display:inline-block;margin-top:8px}
+.gallery{padding:34px 16px}
+.photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:22px}
+figure{margin:0;background:#fbf5ff;border:1px solid #ead9f1;border-radius:17px;padding:7px;overflow:hidden}
+figure img{width:100%;height:220px;object-fit:cover;border-radius:12px;display:block;cursor:zoom-in;transition:transform .35s}
+figure img:hover{transform:scale(1.035)}
+figcaption{font-size:.8rem;padding:9px 3px;color:#76558c}
+footer{padding:38px 20px}
+.signature{font-family:'Great Vibes',cursive;font-size:2rem;color:var(--morado)!important}
+.petals{text-align:center;color:#b58ad1;letter-spacing:10px;animation:float 4s ease-in-out infinite}
+.lightbox{display:none;position:fixed;inset:0;background:#170d20ed;z-index:5;align-items:center;justify-content:center;padding:20px}
+.lightbox.show{display:flex}
+.lightbox img{max-width:95vw;max-height:85vh;object-fit:contain;border-radius:12px}
+#closeLightbox{position:absolute;right:18px;top:18px;font-size:2rem;padding:4px 15px;background:#fff;color:#542477}
+@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{50%{box-shadow:0 0 0 10px #8d55c022,0 8px 22px #54247740}}
+@keyframes float{50%{transform:translateY(-8px)}}
+@media(min-width:650px){.photo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}figure img{height:240px}}
+@media(max-width:380px){.photo-grid{gap:8px}figure img{height:165px}}
